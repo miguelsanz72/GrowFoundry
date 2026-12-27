@@ -1,5 +1,7 @@
 # GrowFoundry Deployment Guides
 
+> **Antes de publicar:** producción exige el sí del responsable para esa versión; ver «Pruebas, builds y producción» en [AGENTS.md](../../AGENTS.md).
+
 This directory contains deployment guides for self-hosting GrowFoundry on various platforms.
 
 ## 📚 Available Guides
